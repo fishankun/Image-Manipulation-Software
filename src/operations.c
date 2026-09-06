@@ -11,10 +11,6 @@ void grayscale(Image *image){
 }
 
 void brightness(Image *image, int input){
-    // int input;
-    // printf("Enter a value: ");
-    // scanf("%d", &input);
-
     for(int i = 0; i < image->width * image->height; i++){
 
         if((input + image->data[i].r) > 255) image->data[i].r = 255;
